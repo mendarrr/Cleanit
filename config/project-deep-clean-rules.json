@@ -1,0 +1,37 @@
+{
+  "_comment": "Opt-in, heavier cleanup on top of project-safe-rules.json. Removes folders that ARE fully regenerable but take real time/bandwidth to rebuild (npm install, rebuilds, etc). Run with --dry-run first if you're not sure what's in your project.",
+  "excludeExactNames": [
+    ".DS_Store",
+    "Thumbs.db",
+    "npm-debug.log",
+    "yarn-error.log",
+    "yarn-debug.log",
+    ".eslintcache"
+  ],
+  "excludeNamePatterns": [
+    "\\.log$",
+    "\\.pyc$",
+    "\\.swp$",
+    "\\.swo$",
+    "~$"
+  ],
+  "trackerMatchers": [],
+  "duplicateFetchPattern": null,
+  "removeZeroByteFiles": false,
+  "removeEmptyDirectories": true,
+  "excludeDirectories": [
+    "node_modules",
+    "__pycache__",
+    ".pytest_cache",
+    ".mypy_cache",
+    "dist",
+    "build",
+    "coverage",
+    ".next",
+    ".nuxt",
+    ".parcel-cache",
+    ".turbo",
+    "venv",
+    ".venv"
+  ]
+}

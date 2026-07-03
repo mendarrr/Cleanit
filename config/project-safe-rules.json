@@ -1,0 +1,28 @@
+{
+  "_comment": "Safe for any project. Removes only OS junk, editor artifacts, logs, and language-level caches that are always regenerable in seconds. Does NOT touch node_modules, dist, build, or anything expensive to rebuild — use project-deep-clean-rules.json for that.",
+  "excludeExactNames": [
+    ".DS_Store",
+    "Thumbs.db",
+    "npm-debug.log",
+    "yarn-error.log",
+    "yarn-debug.log",
+    ".eslintcache"
+  ],
+  "excludeNamePatterns": [
+    "\\.log$",
+    "\\.pyc$",
+    "\\.swp$",
+    "\\.swo$",
+    "~$"
+  ],
+  "trackerMatchers": [],
+  "duplicateFetchPattern": null,
+  "removeZeroByteFiles": false,
+  "removeEmptyDirectories": true,
+  "excludeDirectories": [
+    "__pycache__",
+    ".pytest_cache",
+    ".mypy_cache",
+    ".DS_Store"
+  ]
+}

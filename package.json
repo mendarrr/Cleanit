@@ -1,0 +1,16 @@
+{
+  "name": "mirror-tool",
+  "version": "1.0.0",
+  "description": "Mirrors websites with HTTrack and cleans the output for design-reference use.",
+  "type": "module",
+  "bin": {
+    "mirror-tool": "./cli.js"
+  },
+  "scripts": {
+    "mirror": "node cli.js mirror",
+    "clean": "node cli.js clean"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

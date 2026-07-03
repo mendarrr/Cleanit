@@ -1,0 +1,36 @@
+{
+  "excludeExactNames": [
+    "hts-cache",
+    "hts-log.txt",
+    "cookies.txt",
+    "hts-in_progress.lock",
+    "backblue.gif",
+    "fade.gif"
+  ],
+  "excludeNamePatterns": [
+    "\\.log$",
+    "^ehtt.*",
+    "\\.tmp$"
+  ],
+  "trackerMatchers": [
+    "google-analytics.com",
+    "googletagmanager.com",
+    "gtag",
+    "hotjar.com",
+    "facebook.net",
+    "fbevents",
+    "doubleclick.net",
+    "connect.facebook.net",
+    "segment.io",
+    "mixpanel.com",
+    "cdn.amplitude.com",
+    "clarity.ms",
+    "intercom.io",
+    "hs-scripts.com",
+    "hsforms.net"
+  ],
+  "duplicateFetchPattern": "(\\(\\d+\\))(\\.[a-zA-Z0-9]+)$|(_\\d+)(\\.[a-zA-Z0-9]+)$",
+  "removeZeroByteFiles": true,
+  "removeEmptyDirectories": true,
+  "excludeDirectories": []
+}
